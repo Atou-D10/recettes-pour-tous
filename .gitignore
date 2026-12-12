@@ -1,0 +1,9 @@
+data/*
+!data/README.md
+data_synthetique/
+CLAUDE.md
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+.DS_Store
