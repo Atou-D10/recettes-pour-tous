@@ -1,3 +1,11 @@
+# Dependances du projet "Recettes pour tous" (environnement fige, Python 3.12).
+# Bibliotheques utilisees directement : numpy, scipy, pandas, matplotlib, jupyter, ipykernel.
+# Les autres lignes sont leurs dependances, figees pour rendre l'installation reproductible.
+# Teste avec Python 3.12.10 ; Python 3.11 n'est PAS pris en charge par ces versions
+# (numpy 2.5.5, scipy 1.18.1, contourpy 1.4.0 et soupsieve 4.1.4 exigent Python >= 3.12).
+# pywinpty n'existe que sous Windows : marqueur sys_platform pour Mac/Linux.
+# Regenerer : pip freeze | Out-File requirements.txt -Encoding ascii
+# puis remettre cet en-tete et le marqueur de pywinpty.
 anyio==4.16.0
 argon2-cffi==25.1.0
 argon2-cffi-bindings==26.2.0
@@ -76,7 +84,7 @@ Pygments==2.21.0
 pyparsing==3.3.3
 python-dateutil==4.0.0
 python-json-logger==4.2.0
-pywinpty==3.1.2
+pywinpty==3.1.2; sys_platform == "win32"
 PyYAML==6.0.4
 pyzmq==27.3.0
 referencing==0.37.0
