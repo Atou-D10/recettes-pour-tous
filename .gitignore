@@ -1,9 +1,25 @@
+# Données Food.com : volumineuses et non redistribuables (« Data files © Original Authors »).
+# Seul data/README.md (instructions de téléchargement) est versionné.
 data/*
 !data/README.md
 data_synthetique/
+*.zip
+
+# Fichier d'instructions local de l'assistant (non versionné)
 CLAUDE.md
-__pycache__/
-.ipynb_checkpoints/
+
+# Environnements virtuels (le venv du projet vit hors du dépôt : $HOME\venvs\recettes)
 .venv/
+venv/
+env/
+
+# Python et Jupyter
+__pycache__/
 *.pyc
+.ipynb_checkpoints/
+
+# Fichiers système et outils locaux
 .DS_Store
+Thumbs.db
+desktop.ini
+.github/modernize/
