@@ -23,3 +23,7 @@ __pycache__/
 Thumbs.db
 desktop.ini
 .github/modernize/
+
+# Fichiers intermédiaires de la conversion de la note en PDF
+report/note_projet.html
+report/.navigateur_temp/
