@@ -221,7 +221,7 @@ Le goût de l'utilisateur pour une catégorie est lissé par Laplace.
 
 | Liste (test) | NDCG@10 | Prix [IC à 95 %] | APLT | Couverture | Ratio petits contrib. | Ratio `african` | Écart actifs/peu actifs |
 |---|---|---|---|---|---|---|---|
-| Hybride sans correction | 0,0212 | – | 0,003 | 3,9 % | 0,96 | 0,24 | +58 % |
+| Hybride sans correction | 0,0212 | – | 0,003 | 3,8 % | 0,96 | 0,24 | +58 % |
 | + re-classement traîne (λ = 0,4) | 0,0206 | −2,8 % [−4,1 ; −1,6] | 0,087 | 10,0 % | 0,96 | 0,25 | +56 % |
 | + re-classement petits contributeurs (λ = 0,8) | 0,0212 | +0,0 % [−2,3 ; +2,6] | 0,004 | 4,0 % | 1,70 | 0,22 | +61 % |
 

@@ -19,9 +19,9 @@ Les chiffres viennent de l'exécution complète du notebook sur les vraies donn�
 
 | Modèle (test) | NDCG@10 | P@10 | R@10 | Couverture | Longue traîne (APLT) |
 |---|---|---|---|---|---|
-| Aléatoire | 0,0004 | 0,0003 | 0,0003 | 0,879 | 0,800 |
-| Popularité | 0,0186 | 0,0124 | 0,0215 | 0,001 | 0,000 |
-| Item-kNN | 0,0177 | 0,0117 | 0,0185 | 0,248 | 0,151 |
+| Aléatoire | 0,0004 | 0,0003 | 0,0002 | 0,879 | 0,800 |
+| Popularité | 0,0186 | 0,0123 | 0,0215 | 0,001 | 0,000 |
+| Item-kNN | 0,0177 | 0,0117 | 0,0184 | 0,248 | 0,151 |
 | ALS implicite | 0,0210 | 0,0132 | 0,0221 | 0,025 | 0,001 |
 | Contenu TF-IDF | 0,0025 | 0,0018 | 0,0029 | 0,259 | 0,633 |
 | **Hybride** (ALS + contenu) | **0,0212** | **0,0136** | **0,0230** | 0,038 | 0,003 |

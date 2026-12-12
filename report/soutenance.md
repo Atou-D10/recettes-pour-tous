@@ -87,7 +87,7 @@ Tous les chiffres viennent du notebook (`resultats/tableau_test.csv`, `resultats
 
 **Diapo 11. Correction et son prix (Q3, H3)** (10:00 → 11:00)
 - Figure : `fig_pareto.png`. λ est choisi en validation par une règle écrite à l'avance (perte d'au plus 5 %).
-- Vers la traîne (λ = 0,4) : APLT de 0,003 à 0,087, couverture de 3,9 % à 10 %, pour un prix de **−2,8 %** (IC de −4,1 % à −1,6 %).
+- Vers la traîne (λ = 0,4) : APLT de 0,003 à 0,087, couverture de 3,8 % à 10 %, pour un prix de **−2,8 %** (IC de −4,1 % à −1,6 %).
 - Vers les petits contributeurs (λ = 0,8) : ratio de 0,96 à 1,70, sans perte mesurable. **H3 confirmée.**
 - *Limite* : `african` n'est pas corrigé, car corriger un biais n'en corrige pas un autre.
 
