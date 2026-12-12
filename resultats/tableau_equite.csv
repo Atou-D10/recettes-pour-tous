@@ -1,0 +1,4 @@
+liste,NDCG@10,prix (%),"prix IC 2,5 %","prix IC 97,5 %",longue traîne (APLT),couverture,ratio expo. petits contrib.,ratio expo. african,écart actifs/peu actifs
+hybride sans correction,0.02118,0.00000,0.00000,0.00000,0.00313,0.03846,0.96350,0.23925,0.58169
++ re-classement traîne,0.02057,-2.84583,-4.07824,-1.55155,0.08716,0.09974,0.95998,0.25256,0.56440
++ re-classement petits contributeurs,0.02118,0.00193,-2.32793,2.57841,0.00387,0.04025,1.69713,0.21708,0.60701

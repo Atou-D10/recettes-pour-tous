@@ -1,0 +1,99 @@
+{
+  "configuration": {
+    "seed": 42,
+    "max_users": 8000,
+    "min_user_interactions": 10,
+    "min_recipe_interactions": 5,
+    "test_fraction": 0.2,
+    "validation_fraction": 0.1,
+    "relevant_rating": 4,
+    "top_k": 10,
+    "n_bootstrap": 1000,
+    "tracked_tag": "african"
+  },
+  "effectifs": {
+    "utilisateurs": 8000,
+    "recettes": 37939,
+    "avis": 416778,
+    "avis_entrainement": 295135,
+    "avis_validation": 35683,
+    "avis_test": 85960,
+    "utilisateurs_evalues_validation": 7631,
+    "utilisateurs_evalues_test": 7930,
+    "utilisateurs_sans_porc_ni_alcool_test": 168,
+    "recettes_nouvelles": 3794,
+    "utilisateurs_etagere_nouveautes": 1461
+  },
+  "reglages_retenus": {
+    "knn": {
+      "k": 100,
+      "shrinkage": 25.0
+    },
+    "als": {
+      "n_factors": 32,
+      "reg": 50.0,
+      "alpha": 10.0,
+      "n_iterations": 8
+    },
+    "hybrid": {
+      "cf_model": "als",
+      "alpha": 0.7,
+      "tau": 0
+    },
+    "rerank": {
+      "traîne": 0.4,
+      "petits contributeurs": 0.8
+    }
+  },
+  "grilles": {
+    "knn": {
+      "k": [
+        20,
+        50,
+        100
+      ],
+      "shrinkage": [
+        0,
+        25
+      ]
+    },
+    "als": {
+      "reg": [
+        10,
+        50
+      ],
+      "alpha": [
+        1,
+        10
+      ]
+    },
+    "hybride": {
+      "alpha": [
+        0,
+        0.3,
+        0.5,
+        0.7,
+        0.9,
+        1
+      ],
+      "tau": [
+        0,
+        3
+      ]
+    },
+    "reclassement_lambda": [
+      0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ]
+  },
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2"
+  }
+}
