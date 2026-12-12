@@ -120,6 +120,19 @@ deactivate                                   # pour quitter ; source ... pour r�
 
 Sous Git Bash (Windows), l'activation est `source ~/venvs/recettes/Scripts/activate`.
 
+### Dépannage
+
+| Problème | Solution |
+|---|---|
+| PowerShell refuse `Activate.ps1` (« l'exécution de scripts est désactivée ») | Autoriser les scripts pour cette fenêtre seulement, puis relancer l'activation : `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` |
+| Installation très lente ou interrompue, fichiers verrouillés | Le venv est probablement dans OneDrive. Le supprimer, puis le recréer dans `$HOME\venvs\recettes` (étape 2). Vérifier aussi qu'aucun dossier `.venv` n'existe dans le dépôt. |
+| `pip install` échoue sur numpy ou scipy (« No matching distribution ») | La version de Python n'est pas 3.12. Vérifier avec `python --version`, installer Python 3.12, puis recréer le venv. |
+| `jupyter` introuvable (« n'est pas reconnu ») | Le venv n'est pas activé : relancer `& $HOME\venvs\recettes\Scripts\Activate.ps1` ; l'invite doit commencer par `(recettes)`. |
+| Le noyau « Python (recettes) » n'apparaît pas | Refaire l'étape 5 avec le venv activé, puis redémarrer Jupyter. |
+| `FileNotFoundError: Fichier(s) absent(s) : data/RAW_recipes.csv…` dès la section 1 | Les CSV sont absents ou mal placés. Ils doivent être directement dans `data/`, pas dans un sous-dossier issu de l'archive, et porter leurs noms exacts. Le notebook n'a pas de mode « données synthétiques » : il s'arrête volontairement. |
+| Le notebook ne trouve pas les fichiers alors qu'ils sont présents | Lancer Jupyter depuis la racine du dépôt, ou au moins depuis l'intérieur du dépôt : la section 0 cherche la racine en remontant les dossiers. |
+| `MemoryError` ou ordinateur très lent | Réduire `CFG["max_users"]` dans la section 0 (par exemple à 3 000), puis tout relancer. Les chiffres ne seront plus ceux du README. |
+
 ## Données
 
 1. Se connecter à Kaggle et ouvrir la page du jeu [Food.com Recipes and Interactions](https://www.kaggle.com/datasets/shuyangli94/food-com-recipes-and-user-interactions) (`shuyangli94/food-com-recipes-and-user-interactions`). Il est aussi décrit sur la page de Julian McAuley (UCSD).
