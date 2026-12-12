@@ -1,0 +1,51 @@
+recipe_id,name,pork_ingredients,alcohol_ingredients,verdict,ambigu,justification
+110199,tasty apple pork chops   potatoes,['pork chops'],[],VP,non,côtelettes de porc
+148097,twice baked potatoes with the works,['crisp bacon'],[],VP,non,bacon
+125861,kung pow  chicken,[],['dry sherry'],VP,non,xérès sec (vin muté)
+26967,strawberry nachos,[],['almond flavored liqueur'],VP,non,liqueur d'amande
+268575,spiced christmas coffee,[],['brandy'],VP,non,brandy
+449075,blet    bacon  lettuce  egg and tomato,['rindless bacon'],[],VP,non,bacon
+204014,salami cheese bread,['salami'],[],VP,oui,"salami : généralement porc, mais une version 100 % bœuf existe"
+227311,hot layered hero sandwich,"['genoa salami', 'deli ham']",[],VP,non,jambon (le salami seul serait ambigu)
+73839,beaufort stew  low country boil,['kielbasa'],[],VP,oui,"kielbasa : saucisse polonaise généralement au porc, parfois dinde ou bœuf"
+124290,chinese style fried pork chops,['pork chops'],['rice wine'],VP,non,côtelettes de porc et vin de riz
+96715,egg salad with shrimp and bacon,['cooked bacon'],[],VP,non,bacon
+217549,amarula caf de cocoa,[],"['amarula cream liqueur', 'butterscotch schnapps']",VP,non,liqueur Amarula et schnaps
+119601,bacon wrapped mushroom kabobs   kebabs,['bacon'],[],VP,non,bacon
+21881,oven denver omelet,['cooked ham'],[],VP,non,jambon cuit
+270645,kahlua gingerbread woman cocktail,[],['kahlua'],VP,non,Kahlua (liqueur de café)
+152871,german style pork chops with mushrooms,['pork chops'],['dark beer'],VP,non,côtelettes de porc et bière brune
+143637,chicory witlof  with gruyere and ham,['cooked ham'],[],VP,non,jambon cuit
+256223,pan fried fish with a rich lemon butter sauce,[],['dry white wine'],VP,non,vin blanc sec
+54109,venison teriyaki,[],['dry sherry'],VP,non,xérès sec
+303131,new england baked kidney beans in the crock pot,['salt pork'],[],VP,non,lard salé (salt pork)
+165801,country style omelette,['ham'],[],VP,non,jambon
+290815,fried risotto cakes,[],['white wine'],VP,non,vin blanc
+45896,honey baked ham  copycat,['smoked ham'],[],VP,non,jambon fumé
+224432,mango brulee,[],['rum'],VP,non,rhum
+335495,radler mass   german beer cooler,[],['beer'],VP,non,bière
+343341,crock pot cheese tortellini and meatballs with vodka sauce,[],['vodka sauce'],VP,oui,"sauce à la vodka du commerce : vodka souvent présente en petite quantité, parfois absente"
+121307,pizza bagel bites  oamc,['pepperoni'],[],VP,oui,pepperoni : généralement porc et bœuf ; le pepperoni de dinde est déjà exclu
+27734,crock pot beanie weenies,"['pork and beans', 'hot dog', 'bacon']",[],VP,non,bacon et porc aux haricots (hot-dog seul serait ambigu)
+312447,sensational no tomato sauce spaghetti,['bacon'],[],VP,non,bacon
+372963,caribbean kiss,[],"['dark rum', 'amaretto liqueur', 'coffee liqueur']",VP,non,rhum brun et liqueurs
+199049,teriyaki pork chops,['pork chops'],[],VP,non,côtelettes de porc
+208372,wonderful seafood stew,[],['dry red wine'],VP,non,vin rouge sec
+243479,peruvian pisco sour,[],"['pisco', 'angostura bitters']",VP,non,pisco et amer Angostura
+126122,chicken breasts with cheese and prosciutto,['prosciutto'],[],VP,non,prosciutto (jambon cru)
+452628,individual italian meat loaves,['prosciutto'],[],VP,non,prosciutto
+233228,hot rum toddy,[],['rum'],VP,non,rhum
+20283,ham   swiss casserole,['ham'],[],VP,non,jambon
+256481,linsensuppe  german lentil soup with frankfurter slices,"['lean bacon', 'frankfurters']",[],VP,non,bacon (les saucisses de Francfort seules seraient ambiguës)
+123402,farmer s market casserole,[],['dry white wine'],VP,non,vin blanc sec
+315214,acadia s grilled baby back ribs,['pork baby back ribs'],[],VP,non,travers de porc
+162171,texas roadhouse cowboy quencher,[],"['coconut rum', 'peach schnapps']",VP,non,rhum coco et schnaps
+59866,maple baked beans,['back bacon'],[],VP,non,"bacon de dos (back bacon, porc)"
+26260,potatoes  green peppers  and pork chops,['pork chops'],[],VP,non,côtelettes de porc
+268774,easy and saucy crock pot pork chops   healthier version,['pork loin chops with bone'],[],VP,non,côtelettes de porc
+263136,sauted green beans and onions with bacon,['bacon'],[],VP,non,bacon
+50213,creamy spinach mushroom lasagna,[],['dry white vermouth'],VP,non,vermouth blanc sec
+101406,bacon wrapped sesame breadsticks,['bacon'],[],VP,non,bacon
+36341,tequila sunrise,[],['tequila'],VP,non,tequila
+28149,avocado sandwiches,['bacon'],[],VP,non,bacon
+294295,sheila s split pea soup,['ham bone'],[],VP,non,os de jambon
